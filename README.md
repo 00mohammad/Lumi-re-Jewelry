@@ -1,222 +1,198 @@
-## 🌐 Live Demo
+# Lumière Jewelry
 
-🔗 [View Live Website](https://00mohammad.github.io/Lumi-re-Jewelry/)
+A static, responsive jewelry storefront built with HTML5, CSS3, and Vanilla
+JavaScript ES modules. The root `index.html` remains the site entry point for
+local preview and GitHub Pages.
 
-**</>** [View Source Code](https://github.com/00mohammad/Lumi-re-Jewelry)
-
-## 🎨 Design
-
-🔗 Figma Design  
-https://www.figma.com/design/MXs9G08T5IzsMjQsxu5yo7/Jewelry-Shop---Landing-Page--Community-?node-id=5-2381&t=G7CedKziKa62FGJe-0
-
-# 💎 Lumière Jewelry
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Responsive-Yes-success?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge">
-</p>
-
-<p align="center">
-A modern, elegant, and fully responsive jewelry website built with <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>.
-Designed with a premium user experience, clean UI, smooth interactions, and optimized performance across all devices.
-</p>
-
----
-
-## ✨ Preview
-
-### 💻 Desktop
-
-<p align="center">
-  <img src="./assets/Design/Desktop - Landing Page.png" alt="Desktop Preview" width="100%">
-</p>
-
-### 📱 Mobile
-
-<p align="center">
-  <img src="./assets/Design/Mobile - Landing Page.png" alt="Mobile Preview" width="35%">
-</p>
-
----
-
-## 🌐 Live Demo
-
-🚧 Coming Soon...
-
----
-
-## 📖 About
-
-**Lumière Jewelry** is a modern luxury jewelry landing page designed to provide an elegant and premium shopping experience.
-
-The project focuses on creating a visually appealing interface with responsive layouts, smooth interactions, semantic HTML, and maintainable front-end code.
-
----
-
-## 🎨 Design
-
-The interface was designed in **Figma** before development.
-
-| Device     |  Width |
-| ---------- | -----: |
-| 💻 Desktop | 1440px |
-| 📱 Mobile  |  375px |
-
----
-
-## ✨ Features
-
-- 💎 Modern & Elegant User Interface
-- 📱 Fully Responsive Design
-- ⚡ Optimized Performance
-- 🎨 Premium Typography
-- 🛍️ Featured Jewelry Collections
-- ❤️ Wishlist Interface
-- 🛒 Shopping Cart Interface
-- 🔍 Search Interface
-- 📢 Promotional Banner
-- ⭐ Customer Testimonials
-- 📷 Product Gallery
-- 📩 Newsletter Subscription
-- 📞 Contact Section
-- 🔗 Social Media Links
-- ✨ Smooth Animations
-- ♿ Semantic & Accessible HTML
-- 🌙 Clean and Maintainable Code
-- 🚀 Cross-Browser Compatibility
-
----
-
-## 🛠️ Built With
-
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Google Fonts (Poppins)
-
----
-
-## 📁 Project Structure
+## Architecture
 
 ```text
 Lumi-re-Jewelry/
-│
-├── assets/
-│   ├── css/
-│   ├── js/
-│   ├── images/
-│   ├── icons/
-│   ├── fonts/
-│   └── Design/
-│       ├── Desktop - Landing Page.png
-│       └── Mobile - Landing Page.png
-│
 ├── index.html
+├── assets/
+│   ├── Design/
+│   │   ├── Desktop - Landing Page.png
+│   │   └── Mobile - Landing Page.png
+│   ├── fonts/
+│   │   └── README.md
+│   ├── icons/
+│   │   ├── Star.svg
+│   │   ├── WhatsApp.svg
+│   │   ├── arrow-left-white.svg
+│   │   ├── arrow-right-white.svg
+│   │   ├── external-link.svg
+│   │   ├── logo-w.svg
+│   │   ├── logo.svg
+│   │   ├── menu.svg
+│   │   ├── more-arrow.svg
+│   │   ├── search.svg
+│   │   ├── shopping-bag-white.svg
+│   │   ├── shopping-bag.svg
+│   │   ├── telegram.svg
+│   │   └── youtube.svg
+│   └── images/
+│       ├── bracelet-category.png
+│       ├── bracelet.png
+│       ├── brooch-category.png
+│       ├── brooch.png
+│       ├── butterfly-diamond-pendant.png
+│       ├── butterfly-diamond-ring.png
+│       ├── butterfly-diamond-stud-earrings.png
+│       ├── butterfly-stud-earrings.png
+│       ├── collection-desktop.png
+│       ├── collection-mobile.png
+│       ├── earrings-category.png
+│       ├── heart-necklace.png
+│       ├── hero-accent.png
+│       ├── hero-jewelry-desktop.png
+│       ├── hero-jewelry-mobile.png
+│       ├── jewelry-product-01.png
+│       ├── jewelry-product-02.png
+│       ├── jewelry-product-03.png
+│       ├── necklaces-category.png
+│       ├── profile-avatar.png
+│       ├── ring-category.png
+│       ├── ruby-ring.png
+│       └── sun-jewelry.png
+├── src/
+│   ├── vanilla/
+│   │   ├── README.md
+│   │   ├── css/
+│   │   │   ├── base/
+│   │   │   │   └── base.css
+│   │   │   ├── components/
+│   │   │   │   └── README.md
+│   │   │   ├── layout/
+│   │   │   │   └── README.md
+│   │   │   ├── sections/
+│   │   │   │   └── storefront.css
+│   │   │   ├── tokens/
+│   │   │   │   └── tokens.css
+│   │   │   ├── utilities/
+│   │   │   │   └── responsive.css
+│   │   │   └── main.css
+│   │   └── js/
+│   │       ├── components/
+│   │       │   └── README.md
+│   │       ├── constants/
+│   │       │   └── README.md
+│   │       ├── core/
+│   │       │   └── README.md
+│   │       ├── features/
+│   │       │   ├── featured-carousel.js
+│   │       │   └── mobile-navigation.js
+│   │       ├── services/
+│   │       │   └── README.md
+│   │       ├── utils/
+│   │       │   └── README.md
+│   │       └── app.js
+│   └── react/                 # future structure; not imported or implemented
+│       ├── README.md
+│       ├── app/
+│       │   ├── App.jsx        # comment-only placeholder
+│       │   ├── README.md
+│       │   ├── main.jsx       # comment-only placeholder
+│       │   └── router.jsx     # comment-only placeholder
+│       ├── components/
+│       │   ├── README.md
+│       │   ├── common/README.md
+│       │   └── ui/README.md
+│       ├── context/
+│       │   └── README.md
+│       ├── constants/
+│       │   └── README.md
+│       ├── features/
+│       │   ├── README.md
+│       │   ├── cart/README.md
+│       │   ├── navigation/README.md
+│       │   ├── products/README.md
+│       │   └── wishlist/README.md
+│       ├── hooks/
+│       │   └── README.md
+│       ├── layouts/
+│       │   └── README.md
+│       ├── pages/
+│       │   └── README.md
+│       ├── services/
+│       │   └── README.md
+│       ├── styles/
+│       │   └── README.md
+│       └── utils/
+│           └── README.md
+├── docs/
+│   ├── architecture/
+│   │   └── overview.md
+│   ├── design-system/
+│   │   └── README.md
+│   └── react-migration/
+│       └── ROADMAP.md
+├── tests/
+│   └── README.md
+├── .gitignore
 ├── README.md
-└── LICENSE
+├── package-lock.json
+├── package.json
+└── vite.config.js
 ```
 
----
+The Vanilla page loads `src/vanilla/css/main.css` and
+`src/vanilla/js/app.js`. Assets stay at the root so all existing HTML image and
+icon paths remain relative to `index.html`. CSS imports are relative to the
+Vanilla stylesheet. React placeholders are not referenced by the current page.
 
-## 🚀 Getting Started
+## Run locally
 
-### 1. Clone the repository
+Install the development dependency and start Vite:
 
 ```bash
-git clone https://github.com/00mohammad/Lumi-re-Jewelry.git
+npm install
+npm run dev
 ```
 
-### 2. Navigate to the project folder
+Requires Node.js 20.19+ or 22.12+.
+
+Open the local URL printed by Vite. The root `index.html` remains the entry
+point; Vite processes its Vanilla ES module and CSS imports without changing
+the current application architecture.
+
+Create and locally inspect the production build:
 
 ```bash
-cd Lumi-re-Jewelry
+npm run build
+npm run preview
 ```
 
-### 3. Open the project
+The static output is written to `dist/`. Vite uses the GitHub Pages base path
+`/Lumi-re-Jewelry/`; publish the contents of `dist/` as the Pages artifact.
+The development script overrides the base to `/` for the standard local URL.
 
-Open **index.html** directly in your browser, or use **Live Server** in Visual Studio Code.
+## Current behavior
 
----
+- Responsive navigation menu
+- Featured-products carousel on mobile/tablet
+- CSS-driven benefits marquee
+- Static product, category, newsletter, and social sections
 
-## 📱 Responsive Design
+The product bag, search, newsletter, and social items are presentation
+affordances; no cart, search, subscription, or social integrations are
+implemented.
 
-Designed and optimized for:
+## Design and migration documentation
 
-| Device     |  Width |
-| ---------- | -----: |
-| 💻 Desktop | 1440px |
-| 📱 Mobile  |  375px |
+- [Architecture overview](docs/architecture/overview.md)
+- [Shared design system](docs/design-system/README.md)
+- [React migration roadmap](docs/react-migration/ROADMAP.md)
+- [Validation notes](tests/README.md)
 
----
+React is deliberately not installed or implemented. Do not switch the current
+entry point or remove Vanilla files until a separately approved migration has
+passed visual, accessibility, and behavior parity checks.
 
-## 🎯 Learning Goals
+## Links
 
-This project was created to improve and practice:
-
-- Semantic HTML5
-- Modern CSS3
-- Responsive Web Design
-- Flexbox
-- CSS Grid
-- JavaScript DOM Manipulation
-- UI/UX Principles
-- Performance Optimization
-- Clean Code Practices
-- Front-End Development Workflow
-
----
-
-## 🚀 Future Improvements
-
-- Product Details Page
-- Shopping Cart Functionality
-- Wishlist Functionality
-- Search Functionality
-- Product Filtering
-- Dark Mode
-- Login & Registration
-- Backend Integration
-- REST API
-- Payment Gateway
-- React Version
-- Next.js Version
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome.
-
-If you'd like to contribute:
-
-1. Fork the repository.
-2. Create a new branch.
-3. Commit your changes.
-4. Push to your branch.
-5. Open a Pull Request.
-
----
-
-## ⭐ Support
-
-If you like this project, consider giving it a ⭐ on GitHub.
-
----
-
-## 👨‍💻 Author
-
-**Mohammad Honarmande**
-
-- GitHub: https://github.com/00mohammad
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
+- Live site: https://00mohammad.github.io/Lumi-re-Jewelry/
+- Source: https://github.com/00mohammad/Lumi-re-Jewelry
+- Figma: https://www.figma.com/design/MXs9G08T5IzsMjQsxu5yo7/Jewelry-Shop---Landing-Page--Community-?node-id=5-2381
 
 ---
 

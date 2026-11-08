@@ -3,76 +3,83 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Discover elegant jewelry collections and timeless designs from Lumière Jewelry.">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 
-    <title>Lumière Jewelry</title>
+    <title>Lumière Jewelry | Timeless Designs</title>
 
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Bodoni+Moda:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap"
       rel="stylesheet">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./src/vanilla/css/main.css">
   </head>
 
   <body>
 
-    <header>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-      <section>
+    <header class="site-header" id="top">
+      <div class="header-content">
 
         <div class="header-container">
 
-          <!-- Menu -->
-
-          <img class="menu-icon" src="./assets/icons/menu.svg" alt="Menu">
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-controls="primary-navigation"
+            aria-expanded="false">
+            <img class="menu-icon" src="./assets/icons/menu.svg" alt="">
+          </button>
 
           <!-- Logo -->
 
           <div class="logo">
-            <img class="logo-icon" src="./assets/icons/logo.svg" alt="Logo">
-            <h1>Sun</h1>
+            <img class="logo-icon" src="./assets/icons/logo.svg" alt="">
+            <span class="logo-name">Sun</span>
           </div>
 
           <!-- Navigation -->
 
-          <nav>
+          <nav id="primary-navigation" aria-label="Primary navigation">
             <ul>
-              <li><a href="#">Ring</a></li>
-              <li><a href="#">Bracelet</a></li>
-              <li><a href="#">Necklaces</a></li>
-              <li><a href="#">Earrings</a></li>
+              <li><a href="#ring">Ring</a></li>
+              <li><a href="#bracelet">Bracelet</a></li>
+              <li><a href="#necklaces">Necklaces</a></li>
+              <li><a href="#earrings">Earrings</a></li>
             </ul>
           </nav>
 
           <!-- Actions -->
 
-          <div class="header-actions">
-            <img class="search-icon" src="./assets/icons/search.svg"
-              alt="Search">
-            <img class="shopping-icon" src="./assets/icons/shopping-bag.svg"
-              alt="Shopping bag">
+          <div class="header-actions" aria-hidden="true">
+            <img class="search-icon" src="./assets/icons/search.svg" alt="">
+            <img class="shopping-icon" src="./assets/icons/shopping-bag.svg" alt="">
             <img class="profile-icon" src="./assets/images/profile-avatar.png"
-              alt="Profile">
+              alt="" width="40" height="40">
           </div>
 
         </div>
 
-        <section class="hero">
+        <section class="hero" aria-label="Lumière Jewelry introduction">
           <div class="header-bottom">
 
             <div class="hero-content">
-              <h2 class="hero-title">
+              <h1 class="hero-title">
                 Disc
                 <span class="hero-word">
                   <span class="hero-oval"></span>
                 </span>
                 <span class="hero-ver">ver the</span>
-              </h2>
+              </h1>
 
               <h2 class="hero-title">
                 best jewelry
@@ -92,7 +99,10 @@
               <img
                 class="hero-accent-image"
                 src="./assets/images/hero-accent.png"
-                alt="Jewelry" />
+                alt=""
+                width="142"
+                height="142"
+                fetchpriority="high" />
 
             </div>
 
@@ -100,7 +110,10 @@
               <img
                 class="hero-main-image"
                 src="./assets/images/hero-jewelry-desktop.png"
-                alt="Jewelry collection" />
+                alt="A selection of fine jewelry"
+                width="613"
+                height="716"
+                fetchpriority="high" />
             </div>
 
           </div>
@@ -108,25 +121,32 @@
           <img
             class="hero-secondary-image hero-desktop-image"
             src="./assets/images/hero-jewelry-desktop.png"
-            alt="Jewelry collection" />
+            alt=""
+            width="613"
+            height="716"
+            fetchpriority="high" />
 
           <img
             class="hero-secondary-image hero-mobile-image"
             src="./assets/images/hero-jewelry-mobile.png"
-            alt="Jewelry collection" />
+            alt=""
+            width="336"
+            height="387"
+            fetchpriority="high" />
         </section>
 
-      </header>
+      </div>
+    </header>
 
-      <main>
+      <main id="main-content">
 
         <section class="features-bar">
           <div class="features-track">
 
-            <div class="features-list">
+            <div class="features-list" aria-label="Shopping benefits">
 
               <img class="feature-star-icon" src="./assets/icons/Star.svg"
-                alt="#Star">
+                alt="" aria-hidden="true">
               <p>Free delivery</p>
 
               <img class="feature-star-icon" src="./assets/icons/Star.svg"
@@ -147,10 +167,10 @@
 
             </div>
 
-            <div class="features-list">
+            <div class="features-list" aria-hidden="true">
 
               <img class="feature-star-icon" src="./assets/icons/Star.svg"
-                alt="#Star">
+                alt="">
               <p>Free delivery</p>
 
               <img class="feature-star-icon" src="./assets/icons/Star.svg"
@@ -174,19 +194,19 @@
           </div>
         </section>
 
-        <section class="collections">
+        <section class="collections" id="collections" aria-labelledby="collections-title">
 
           <!-- Collections Header -->
 
           <div class="collections-header">
 
-            <h4 class="section-title">Collections</h4>
+            <h2 class="section-title" id="collections-title">Collections</h2>
 
-            <div class="collections-more">
-              <p>More</p>
+            <a class="collections-more" href="#new-products">
+              <span>More</span>
               <img class="collections-more-icon"
-                src="./assets/icons/more-arrow.svg" alt>
-            </div>
+                src="./assets/icons/more-arrow.svg" alt="">
+            </a>
 
           </div>
 
@@ -200,7 +220,11 @@
               <img
                 class="collection-desktop-image"
                 src="./assets/images/collection-desktop.png"
-                alt="Jewelry collection">
+                alt="A curated collection of fine jewelry"
+                width="596"
+                height="752"
+                loading="lazy"
+                decoding="async">
             </div>
 
             <!-- Product 1 -->
@@ -210,16 +234,21 @@
               <img
                 class="product-image"
                 src="./assets/images/butterfly-stud-earrings.png"
-                alt="Mini Butterfly Stud Earrings">
+                alt="Mini butterfly stud earrings"
+                width="285"
+                height="280"
+                loading="lazy"
+                decoding="async">
 
-              <h4 class="product-title">Mini Butterfly Stud Earrings</h4>
+              <h3 class="product-title">Mini Butterfly Stud Earrings</h3>
 
               <p class="product-price">549.10 $</p>
 
               <img
                 class="shopping-bag-icon"
                 src="./assets/icons/shopping-bag.svg"
-                alt="Shopping bag">
+                alt=""
+                aria-hidden="true">
 
             </div>
 
@@ -230,16 +259,21 @@
               <img
                 class="product-image"
                 src="./assets/images/butterfly-diamond-ring.png"
-                alt="Butterfly Diamond Small Ring">
+                alt="Butterfly diamond small ring"
+                width="286"
+                height="280"
+                loading="lazy"
+                decoding="async">
 
-              <h4 class="product-title">Butterfly Diamond Small Ring</h4>
+              <h3 class="product-title">Butterfly Diamond Small Ring</h3>
 
               <p class="product-price">949.00 $</p>
 
               <img
                 class="shopping-bag-icon"
                 src="./assets/icons/shopping-bag.svg"
-                alt="Shopping bag">
+                alt=""
+                aria-hidden="true">
 
             </div>
 
@@ -250,16 +284,21 @@
               <img
                 class="product-image"
                 src="./assets/images/butterfly-diamond-pendant.png"
-                alt="Butterfly Diamond Pendant">
+                alt="Butterfly diamond pendant"
+                width="285"
+                height="280"
+                loading="lazy"
+                decoding="async">
 
-              <h4 class="product-title">Butterfly Diamond Pendant</h4>
+              <h3 class="product-title">Butterfly Diamond Pendant</h3>
 
               <p class="product-price">346.00 $</p>
 
               <img
                 class="shopping-bag-icon"
                 src="./assets/icons/shopping-bag.svg"
-                alt="Shopping bag">
+                alt=""
+                aria-hidden="true">
 
             </div>
 
@@ -270,18 +309,23 @@
               <img
                 class="product-image"
                 src="./assets/images/butterfly-diamond-stud-earrings.png"
-                alt="Butterfly Diamond Small Stud Earrings">
+                alt="Butterfly diamond small stud earrings"
+                width="286"
+                height="280"
+                loading="lazy"
+                decoding="async">
 
-              <h4 class="product-title">
+              <h3 class="product-title">
                 Butterfly Diamond Small Stud Earrings
-              </h4>
+              </h3>
 
               <p class="product-price">269.00 $</p>
 
               <img
                 class="shopping-bag-icon"
                 src="./assets/icons/shopping-bag.svg"
-                alt="Shopping bag">
+                alt=""
+                aria-hidden="true">
 
             </div>
 
@@ -289,12 +333,12 @@
 
         </section>
 
-        <section class="featured-products">
+        <section class="featured-products" id="new-products" aria-labelledby="featured-title">
 
           <div class="featured-header">
 
             <div class="featured-title">
-              <h2>New Products</h2>
+              <h2 id="featured-title">New Products</h2>
               <p>Brilliant design and unique elegance</p>
             </div>
 
@@ -348,7 +392,7 @@
 
           </div>
 
-          <div class="featured-list">
+          <div class="featured-list" aria-label="Featured jewelry products" role="region">
 
             <article class="featured-item">
 
@@ -356,7 +400,11 @@
                 <img
                   class="featured-product-image"
                   src="./assets/images/ruby-ring.png"
-                  alt="Ruby ring">
+                  alt="Ruby ring"
+                  width="298"
+                  height="298"
+                  loading="lazy"
+                  decoding="async">
               </div>
 
               <div class="featured-details">
@@ -373,7 +421,7 @@
                   <img
                     class="featured-bag-icon"
                     src="./assets/icons/shopping-bag-white.svg"
-                    alt>
+                    alt="">
                 </button>
 
               </div>
@@ -386,7 +434,11 @@
                 <img
                   class="featured-product-image"
                   src="./assets/images/heart-necklace.png"
-                  alt="Heart necklace">
+                  alt="Heart necklace"
+                  width="298"
+                  height="298"
+                  loading="lazy"
+                  decoding="async">
               </div>
 
               <div class="featured-details">
@@ -403,7 +455,7 @@
                   <img
                     class="featured-bag-icon"
                     src="./assets/icons/shopping-bag-white.svg"
-                    alt>
+                    alt="">
                 </button>
 
               </div>
@@ -416,7 +468,11 @@
                 <img
                   class="featured-product-image"
                   src="./assets/images/bracelet.png"
-                  alt="Bracelet">
+                  alt="Bracelet"
+                  width="298"
+                  height="298"
+                  loading="lazy"
+                  decoding="async">
               </div>
 
               <div class="featured-details">
@@ -433,7 +489,7 @@
                   <img
                     class="featured-bag-icon"
                     src="./assets/icons/shopping-bag-white.svg"
-                    alt>
+                    alt="">
                 </button>
 
               </div>
@@ -446,7 +502,11 @@
                 <img
                   class="featured-product-image"
                   src="./assets/images/brooch.png"
-                  alt="Brooch">
+                  alt="Brooch"
+                  width="298"
+                  height="298"
+                  loading="lazy"
+                  decoding="async">
               </div>
 
               <div class="featured-details">
@@ -463,7 +523,7 @@
                   <img
                     class="featured-bag-icon"
                     src="./assets/icons/shopping-bag-white.svg"
-                    alt>
+                    alt="">
                 </button>
 
               </div>
@@ -474,47 +534,47 @@
 
         </section>
 
-        <section class="categories">
+        <section class="categories" aria-labelledby="categories-title">
           <div class="categories-container">
 
-            <h2 class="categories-title">Categories</h2>
+            <h2 class="categories-title" id="categories-title">Categories</h2>
 
             <div class="categories-list">
 
-              <a href="#" class="category-item">
+              <a href="#collections" class="category-item" id="brooch">
                 <div class="category-image">
-                  <img src="./assets/images/brooch-category.png" alt="Brooch">
+                  <img src="./assets/images/brooch-category.png" alt="Brooch" width="232" height="225" loading="lazy" decoding="async">
                 </div>
                 <span>Brooch</span>
               </a>
 
-              <a href="#" class="category-item">
+              <a href="#collections" class="category-item" id="earrings">
                 <div class="category-image">
                   <img src="./assets/images/earrings-category.png"
-                    alt="Earrings">
+                    alt="Earrings" width="232" height="225" loading="lazy" decoding="async">
                 </div>
                 <span>Earrings</span>
               </a>
 
-              <a href="#" class="category-item">
+              <a href="#collections" class="category-item" id="necklaces">
                 <div class="category-image">
                   <img src="./assets/images/necklaces-category.png"
-                    alt="Necklaces">
+                    alt="Necklaces" width="232" height="225" loading="lazy" decoding="async">
                 </div>
                 <span>Necklaces</span>
               </a>
 
-              <a href="#" class="category-item">
+              <a href="#collections" class="category-item" id="bracelet">
                 <div class="category-image">
                   <img src="./assets/images/bracelet-category.png"
-                    alt="Bracelet">
+                    alt="Bracelet" width="232" height="225" loading="lazy" decoding="async">
                 </div>
                 <span>Bracelet</span>
               </a>
 
-              <a href="#" class="category-item">
+              <a href="#collections" class="category-item" id="ring">
                 <div class="category-image">
-                  <img src="./assets/images/ring-category.png" alt="Ring">
+                  <img src="./assets/images/ring-category.png" alt="Ring" width="232" height="225" loading="lazy" decoding="async">
                 </div>
                 <span>Ring</span>
               </a>
@@ -537,7 +597,11 @@
             <div class="footer-image footer-image-left">
               <img
                 src="./assets/images/jewelry-product-01.png"
-                alt="Diamond bow ring">
+                alt="Diamond bow ring"
+                width="543"
+                height="654"
+                loading="lazy"
+                decoding="async">
             </div>
 
             <!-- Center -->
@@ -545,7 +609,11 @@
               <div class="footer-image footer-image-top">
                 <img
                   src="./assets/images/jewelry-product-03.png"
-                  alt="Jewelry collection">
+                  alt="A selection of fine jewelry"
+                  width="317"
+                  height="317"
+                  loading="lazy"
+                  decoding="async">
               </div>
 
               <div class="footer-newsletter">
@@ -584,12 +652,20 @@
               <img
                 class="footer-sun-jewelry"
                 src="./assets/images/sun-jewelry.png"
-                alt="Sun Jewelry">
+                alt="Sun Jewelry"
+                width="233"
+                height="233"
+                loading="lazy"
+                decoding="async">
 
               <div class="footer-image footer-image-bottom">
                 <img
                   src="./assets/images/jewelry-product-02.png"
-                  alt="Diamond bracelet">
+                  alt="Diamond bracelet"
+                  width="317"
+                  height="317"
+                  loading="lazy"
+                  decoding="async">
               </div>
             </div>
 
@@ -603,7 +679,7 @@
 
             <!-- Logo -->
             <div class="footer-logo">
-              <img src="./assets/icons/logo-w.svg" alt="Sun">
+              <img src="./assets/icons/logo-w.svg" alt="" aria-hidden="true">
               <span>Sun</span>
             </div>
 
@@ -615,18 +691,15 @@
             <!-- Social Media -->
             <div class="footer-socials">
               <a href="#" aria-label="WhatsApp">
-                <i class="fa-brands fa-whatsapp"><img
-                    src="./assets/icons/WhatsApp.svg" alt></i>
+                <img src="./assets/icons/WhatsApp.svg" alt="" aria-hidden="true">
               </a>
 
               <a href="#" aria-label="Telegram">
-                <i class="fa-brands fa-telegram"><img
-                    src="./assets/icons/telegram.svg" alt></i>
+                <img src="./assets/icons/telegram.svg" alt="" aria-hidden="true">
               </a>
 
               <a href="#" aria-label="YouTube">
-                <i class="fa-brands fa-youtube"><img
-                    src="./assets/icons/youtube.svg" alt="#"></i>
+                <img src="./assets/icons/youtube.svg" alt="" aria-hidden="true">
               </a>
             </div>
 
@@ -635,7 +708,7 @@
 
       </footer>
 
-      <script src="./js/script.js"></script>
+      <script type="module" src="./src/vanilla/js/app.js"></script>
     </body>
 
   </html>
