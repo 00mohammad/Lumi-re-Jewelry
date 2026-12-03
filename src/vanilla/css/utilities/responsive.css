@@ -183,8 +183,8 @@
 
   .header-container {
     position: relative;
-    gap: 16px;
     flex-wrap: wrap;
+    gap: 16px;
   }
 
   .menu-toggle {
@@ -881,7 +881,7 @@
   .header-container {
     position: relative;
     justify-content: space-between;
-    padding: 32px 20px;
+    padding: 16px 10px;
   }
 
   /* Menu */
@@ -963,6 +963,7 @@
   .hero .hero-accent-image {
     width: 87px;
     margin-top: 20px;
+    height: 100%;
   }
 
   .hero .hero-main-image {
@@ -1338,7 +1339,7 @@
   .header-container {
     position: relative;
     justify-content: space-between;
-    padding: 32px 20px;
+    padding: 16px 10px;
   }
 
   /* Menu */
@@ -1420,6 +1421,7 @@
   .hero .hero-accent-image {
     width: 87px;
     margin-top: 20px;
+    height: 100%;
   }
 
   .hero .hero-main-image {
@@ -1687,7 +1689,7 @@
   .footer-bottom {
     margin-top: 20%;
   }
-  
+
   .featured-bag {
     display: block;
   }
