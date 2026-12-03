@@ -1,58 +1,14 @@
-﻿/* Marquee wrapper: clips anything outside the visible area */
-.marquee {
-  overflow: hidden;
-  width: 100%;
-}
+﻿@import "../../vanilla/css/main.css";
 
-/* Moving track: holds both groups side by side and animates them */
-.marquee__track {
-  display: flex;
-  width: max-content;
-  animation: marquee-scroll 25s linear infinite; /* lower value = faster */
-}
-
-/* Pause the animation while the user hovers over the strip */
-.marquee:hover .marquee__track {
-  animation-play-state: paused;
-}
-
-/* One group of items */
-.marquee__group {
-  display: flex;
-  align-items: center;
-  flex-shrink: 0;
-  gap: 16px;
-  padding-right: 16px; /* must equal the gap so the loop has no jump */
-}
-
-/* Text pill */
-.marquee__pill {
-  background: #2b2b2b;
-  color: #fff;
-  padding: 12px 24px;
-  border-radius: 12px;
-  white-space: nowrap;
-}
-
-/* Star separator between pills */
-.marquee__icon {
-  flex-shrink: 0;
-}
-
-/* Right-to-left movement: the track moves left by half its width
-   (exactly one group), then restarts invisibly */
-@keyframes marquee-scroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-/* Respect users who prefer reduced motion */
+/* Keep the features bar moving even when reduced motion is on */
 @media (prefers-reduced-motion: reduce) {
-  .marquee__track {
-    animation: none;
+  .features-track {
+    animation-duration: 24s !important;
+    animation-iteration-count: infinite !important;
   }
+}
+
+/* Move left to right instead of right to left */
+.features-track {
+  animation-direction: reverse;
 }

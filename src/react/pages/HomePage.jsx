@@ -1,17 +1,23 @@
-﻿import Marquee from "../components/common/Marquee.jsx";
+﻿import Header from "../features/navigation/Header.jsx";
 import Hero from "./home/Hero.jsx";
-import Categories from "./home/Categories.jsx";
-import Featured from "./home/Featured.jsx";
+import FeaturesBar from "./home/FeaturesBar.jsx";
 import Collection from "./home/Collection.jsx";
+import Featured from "./home/Featured.jsx";
+import Categories from "./home/Categories.jsx";
 
 export default function HomePage() {
   return (
     <>
-      <Marquee />
-      <Hero />
-      <Categories />
-      <Featured />
-      <Collection />
+      <Header>
+        <Hero />
+      </Header>
+
+      <main id="main-content">
+        <FeaturesBar />
+        <Collection />
+        <Featured />
+        <Categories />
+      </main>
     </>
   );
 }
