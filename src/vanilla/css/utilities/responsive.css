@@ -1324,6 +1324,10 @@
     width: 160px;
     height: 160px;
   }
+
+  .featured-bag {
+    display: block;
+  }
 }
 
 @media screen and (max-width: 375px) {
@@ -1682,5 +1686,9 @@
 
   .footer-bottom {
     margin-top: 20%;
+  }
+  
+  .featured-bag {
+    display: block;
   }
 }
