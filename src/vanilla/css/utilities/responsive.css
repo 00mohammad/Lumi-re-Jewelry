@@ -603,7 +603,7 @@
   /* Hide Bag on Mobile */
 
   .featured-bag {
-    display: none;
+    display: block;
   }
 
   .categories {

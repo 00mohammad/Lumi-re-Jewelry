@@ -79,7 +79,8 @@ export function initFeaturedCarousel(root = document) {
 
     const start = list.scrollLeft;
     const target = start + distance;
-    const duration = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    const duration = window.matchMedia("(prefers-reduced-motion: reduce)")
+      .matches
       ? 0
       : 500;
 

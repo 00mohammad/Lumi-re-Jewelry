@@ -14,7 +14,10 @@ export function initMobileNavigation(root = document) {
     const isOpen = toggle.getAttribute("aria-expanded") !== "true";
 
     toggle.setAttribute("aria-expanded", String(isOpen));
-    toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    toggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation" : "Open navigation",
+    );
     navigation.classList.toggle("is-open", isOpen);
   });
 
@@ -23,7 +26,10 @@ export function initMobileNavigation(root = document) {
   });
 
   root.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+    if (
+      event.key === "Escape" &&
+      toggle.getAttribute("aria-expanded") === "true"
+    ) {
       closeMenu();
       toggle.focus();
     }
