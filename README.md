@@ -1,14 +1,18 @@
 # Lumière Jewelry
 
-A responsive jewelry storefront with two implementations of the same landing
-page: a Vanilla JavaScript version and a React version, both built with Vite.
+A responsive jewelry storefront built with **React, JavaScript, and Vite**, featuring a modern design, responsive navigation, product collections, and a functional shopping cart.
 
-## Pages
+## Features
 
-| Version | Entry point | Source |
-| ------- | ----------- | ------ |
-| Vanilla (HTML, CSS, JS ES modules) | `index.html` | `src/vanilla/` |
-| React | `react.html` | `src/react/` |
+- Responsive layout for desktop, tablet, and mobile
+- Responsive navigation and mobile menu
+- Featured products carousel
+- Product collections and categories
+- Shopping cart with add, remove, and quantity controls
+- Automatic cart total calculation
+- Cart data persistence using LocalStorage
+- CSS-driven benefits marquee
+- Reusable React components and organized project structure
 
 ## Screenshots
 
@@ -16,78 +20,96 @@ page: a Vanilla JavaScript version and a React version, both built with Vite.
 | ------- | ------ |
 | <img src="assets/Design/Desktop%20-%20Landing%20Page.png" alt="Desktop landing page" width="600"> | <img src="assets/Design/Mobile%20-%20Landing%20Page.png" alt="Mobile landing page" width="200"> |
 
-## Project structure
+## Project Structure
 
 ```text
 Lumi-re-Jewelry/
-├── index.html              # Vanilla entry point
-├── react.html              # React entry point
+├── index.html
+├── react.html
 ├── assets/
-│   ├── Design/             # Desktop and mobile design previews
+│   ├── Design/
 │   ├── fonts/
 │   ├── icons/
 │   └── images/
 ├── src/
-│   ├── vanilla/
-│   │   ├── css/            # base, tokens, sections, utilities, main.css
-│   │   └── js/             # app.js, features/ (carousel, mobile navigation)
-│   └── react/
-│       ├── app/            # App, main, router
-│       ├── components/     # shared components (Logo)
-│       ├── constants/      # categories, features, navigation, socials
-│       ├── features/       # navigation, products
-│       ├── layouts/        # MainLayout, Footer
-│       ├── pages/          # HomePage and home sections
-│       ├── styles/
-│       └── utils/
-├── .gitignore
+│   ├── components/
+│   │   └── common/
+│   ├── constants/
+│   ├── features/
+│   │   ├── cart/
+│   │   ├── navigation/
+│   │   └── products/
+│   ├── layouts/
+│   ├── pages/
+│   │   └── home/
+│   ├── styles/
+│   ├── utils/
+│   └── vanilla/
+│       └── css/
+├── .github/
+│   └── workflows/
 ├── package.json
 ├── package-lock.json
 └── vite.config.js
 ```
 
-## Run locally
+## Technologies
+
+- React
+- JavaScript (ES Modules)
+- Vite
+- React Router
+- CSS3
+- Swiper
+- LocalStorage
+- Git & GitHub
+
+## Run Locally
+
+Make sure you have Node.js 20.19+ or 22.12+ installed.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Requires Node.js 20.19+ or 22.12+.
-
-Open the local URL printed by Vite:
-
-- Vanilla version: `/`
-- React version: `/react.html`
+Open the local URL provided by Vite in your browser.
 
 ## Build
 
 ```bash
 npm run build
+```
+
+To preview the production build locally:
+
+```bash
 npm run preview
 ```
 
-The static output is written to `dist/`. Vite uses the GitHub Pages base path
-`/Lumi-re-Jewelry/`, and the development script overrides it to `/`.
+The production files are generated in the `dist/` directory.
 
-## Current behavior
+## Shopping Cart
 
-- Responsive navigation menu
-- Featured-products carousel on mobile and tablet
-- CSS-driven benefits marquee
-- Static product, category, newsletter, and social sections
+The shopping cart includes:
 
-The product bag, search, newsletter, and social items are visual only. No cart,
-search, subscription, or social integrations are implemented.
+- Adding products to the cart
+- Increasing and decreasing product quantities
+- Removing individual products
+- Clearing the cart
+- Calculating the total price
+- Saving cart data in LocalStorage
+
+**Note:** Online payment and checkout integration are not implemented yet.
 
 ## Links
 
-- Live site: https://00mohammad.github.io/Lumi-re-Jewelry/
-- Source: https://github.com/00mohammad/Lumi-re-Jewelry
-- Figma: https://www.figma.com/design/MXs9G08T5IzsMjQsxu5yo7/Jewelry-Shop---Landing-Page--Community-?node-id=5-2381
+- **Live Demo:** https://00mohammad.github.io/Lumi-re-Jewelry/
+- **GitHub Repository:** https://github.com/00mohammad/Lumi-re-Jewelry
+- **Figma Design:** https://www.figma.com/design/MXs9G08T5IzsMjQsxu5yo7/Jewelry-Shop---Landing-Page--Community-?node-id=5-2381
 
 ---
 
 <p align="center">
-Made with ❤️ by <strong>Mohammad Honarmande</strong>
+  Made with ❤️ by <strong>Mohammad Honarmande</strong>
 </p>
