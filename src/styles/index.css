@@ -1,4 +1,4 @@
-﻿@import "../../vanilla/css/main.css";
+﻿@import "../vanilla/css/main.css";
 
 /* Keep the features bar moving even when reduced motion is on */
 @media (prefers-reduced-motion: reduce) {
@@ -12,3 +12,4 @@
 .features-track {
   animation-direction: reverse;
 }
+
